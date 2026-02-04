@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.code-explorer/
+coverage/
+config/.env
+
+.DS_Store
